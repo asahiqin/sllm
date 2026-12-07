@@ -28,7 +28,7 @@ function(add_unit_test test_name test_src)
     target_include_directories(${test_name} PRIVATE tests)
 
     # Avoid Any Memory Leakage
-    if(CMAKE_C_COMPLIED_ID MATCHES "GNU|Clang")
+    if(CMAKE_C_COMPILER_ID MATCHES "GNU|Clang")
         target_compile_options(${test_name} PRIVATE -Wall -Wextra -g -fsanitize=address,undefined)
         target_link_options(${test_name} PRIVATE -fsanitize=address,undefined)
     endif ()

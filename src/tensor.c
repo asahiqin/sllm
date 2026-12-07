@@ -9,7 +9,7 @@
 
 Matrix matrix(MatrixConfig config)
 {
-    double *p = malloc(config.row * config.col);
+    double *p = calloc(config.row * config.col, sizeof(double));
     return (Matrix){
         .col = config.col,
         .row = config.row,

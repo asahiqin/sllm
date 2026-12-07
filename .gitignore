@@ -5,7 +5,13 @@ build/
 dist/
 wheels/
 *.egg-info
+
+# build files
 cmake-build-debug
+build
+
+# IDEA
 .idea
+
 # Virtual environments
 .venv
