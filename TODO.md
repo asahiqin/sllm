@@ -2,7 +2,7 @@
 
 ## Base
 - [x] Matrix Calculation
-- [ ] Softmax, RNSNorm
+- [x] Softmax, RNSNorm
 - [ ] Sample
 - [ ] Tokenizer
 - [ ] Forward

@@ -7,7 +7,7 @@ add_library(engine_core STATIC
         src/ops.c
         tools/log.c
         tools/array.c
-        include/marco.h
+        include/macro.h
         tools/string.c
         src/tensor.c
         src/arena.c
@@ -37,3 +37,5 @@ function(add_unit_test test_name test_src)
 endfunction()
 
 add_unit_test(test_matrix tests/test_matrix.c)
+add_unit_test(test_ops tests/test_ops.c)
+add_unit_test(test_array tests/test_array.c)
